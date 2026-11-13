@@ -22,7 +22,7 @@ logic.
 
 | Term group | Terms |
 |---|---|
-| **ES_core** | ecosystem services, ecosystem service, ecosystem goods and services, natural capital, nature contributions to people |
+| **ES_core** | ecosystem services, ecosystem service, ecosystem goods and services, natural capital, nature's contributions to people |
 | **ES_specific** | blue carbon, carbon sequestration, nutrient cycling, cultural ecosystem services, provisioning services, regulating services, CICES |
 | **ES_diagnostic** | environmental services, nature services, ecosystem function, ecosystem functions, ecosystem benefits, NCP |
 | **Valuation_monetary** | choice experiment, contingent valuation, willingness to pay, willingness to accept, stated preference, revealed preference, best-worst scaling, benefit transfer, valuation experiment, choice modelling, choice modeling, conjoint, travel cost, hedonic pricing, economic valuation, non-market valuation |
@@ -48,4 +48,5 @@ logic.
 - [2026-10-05 — OpenAlex search update](updates/2026-10-05-search-1230.md)
 - [2026-10-09 — OpenAlex search update](updates/2026-10-09-search-1150.md)
 - [2026-10-16 — OpenAlex search update](updates/2026-10-16-search-1534.md)
+- [2026-11-13 — OpenAlex search update](updates/2026-11-13-search-1702.md)
 <!-- Add a new bullet above this line each time you publish a new update -->

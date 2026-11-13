@@ -14,7 +14,7 @@ TERM_GROUPS = {
         '"ecosystem service"',
         '"ecosystem goods and services"',
         '"natural capital"',
-        '"nature contributions to people"',
+        '"nature\'s contributions to people"'
     ],
     "ES_specific": [
         '"blue carbon"',
