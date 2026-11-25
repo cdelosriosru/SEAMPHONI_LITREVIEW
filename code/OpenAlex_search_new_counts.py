@@ -26,7 +26,7 @@ REPO_ROOT = SCRIPT_DIR.parent                  # .../SEAMPHONI_LITREVIEW
 sys.path.insert(0, str(REPO_ROOT))             # makes inputs/ importable — must run before the imports below
 
 from site_publish import publish_update, auto_push, update_search_terms_section
-from inputs.search_terms import TERM_GROUPS
+from inputs.search_terms_mari import TERM_GROUPS
 from inputs.target_papers import TARGET_DOIS
 
 load_dotenv()
@@ -261,7 +261,7 @@ def main():
         index_path=str(REPO_ROOT / "docs" / "index.md"),
         term_groups=TERM_GROUPS,
     )
-    auto_push(repo_dir=str(REPO_ROOT))
+   # auto_push(repo_dir=str(REPO_ROOT))
 
 
 if __name__ == "__main__":

@@ -164,7 +164,7 @@ def publish_update(docs_dir, date, slug, title, fieldnames, rows):
         date = _date.today().isoformat()
 
     table_md = render_table(fieldnames, rows)
-    page_path = os.path.join(docs_dir, "updates", f"{date}-{slug}.md")
+    page_path = os.path.join(docs_dir, "mari_searches", f"{date}-{slug}.md")
 
     status = upsert_update_page(page_path, title, date, table_md)
     ensure_index_link(os.path.join(docs_dir, "index.md"), date, slug, title)
