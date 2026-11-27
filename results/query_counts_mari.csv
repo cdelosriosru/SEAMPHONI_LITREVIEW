@@ -1,0 +1,73 @@
+﻿Search_stream,Region,Theme,Marine_context,Query_groups,Query_label,Count,DOI_1,DOI_2,DOI_3,DOI_4,DOI_5,DOI_6,DOI_7,DOI_8,DOI_9,DOI_10,DOI_11,DOI_12
+geographical,Iceland,structure,,ES_core AND Region_Iceland,structure_Region_Iceland,472,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Iceland,function,,EF_core AND Region_Iceland,function_Region_Iceland,108,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Iceland,function_form,,EF_core AND EF_form AND Region_Iceland,function_form_Region_Iceland,60,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Iceland,function_transport,,EF_core AND EF_transport AND Region_Iceland,function_transport_Region_Iceland,2,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Iceland,structure_function,,ES_core AND EF_core AND Region_Iceland,structure_function_Region_Iceland,28,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Iceland,structure_abiotic,,ES_core AND Ocean_abiotic AND Region_Iceland,structure_abiotic_Region_Iceland,122,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Iceland,function_abiotic,,EF_core AND Ocean_abiotic AND Region_Iceland,function_abiotic_Region_Iceland,26,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Iceland,organisms_structure,,Ocean_organisms AND ES_core AND Region_Iceland,organisms_structure_Region_Iceland,308,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Iceland,transport_abiotic,,EF_transport AND Ocean_abiotic AND Region_Iceland,transport_abiotic_Region_Iceland,340,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,North_Sea,structure,,ES_core AND Region_North_Sea,structure_Region_North_Sea,1736,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,North_Sea,function,,EF_core AND Region_North_Sea,function_Region_North_Sea,392,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,North_Sea,function_form,,EF_core AND EF_form AND Region_North_Sea,function_form_Region_North_Sea,176,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,North_Sea,function_transport,,EF_core AND EF_transport AND Region_North_Sea,function_transport_Region_North_Sea,48,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,North_Sea,structure_function,,ES_core AND EF_core AND Region_North_Sea,structure_function_Region_North_Sea,130,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,North_Sea,structure_abiotic,,ES_core AND Ocean_abiotic AND Region_North_Sea,structure_abiotic_Region_North_Sea,502,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,North_Sea,function_abiotic,,EF_core AND Ocean_abiotic AND Region_North_Sea,function_abiotic_Region_North_Sea,159,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,North_Sea,organisms_structure,,Ocean_organisms AND ES_core AND Region_North_Sea,organisms_structure_Region_North_Sea,1004,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,North_Sea,transport_abiotic,,EF_transport AND Ocean_abiotic AND Region_North_Sea,transport_abiotic_Region_North_Sea,865,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Mediterranean,structure,,ES_core AND Region_Mediterranean,structure_Region_Mediterranean,8928,0,0,0,1,0,0,0,0,0,0,0,0
+geographical,Mediterranean,function,,EF_core AND Region_Mediterranean,function_Region_Mediterranean,2891,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Mediterranean,function_form,,EF_core AND EF_form AND Region_Mediterranean,function_form_Region_Mediterranean,1100,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Mediterranean,function_transport,,EF_core AND EF_transport AND Region_Mediterranean,function_transport_Region_Mediterranean,131,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Mediterranean,structure_function,,ES_core AND EF_core AND Region_Mediterranean,structure_function_Region_Mediterranean,744,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Mediterranean,structure_abiotic,,ES_core AND Ocean_abiotic AND Region_Mediterranean,structure_abiotic_Region_Mediterranean,1975,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Mediterranean,function_abiotic,,EF_core AND Ocean_abiotic AND Region_Mediterranean,function_abiotic_Region_Mediterranean,913,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Mediterranean,organisms_structure,,Ocean_organisms AND ES_core AND Region_Mediterranean,organisms_structure_Region_Mediterranean,5983,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Mediterranean,transport_abiotic,,EF_transport AND Ocean_abiotic AND Region_Mediterranean,transport_abiotic_Region_Mediterranean,1972,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Madeira,structure,,ES_core AND Region_Madeira,structure_Region_Madeira,228,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Madeira,function,,EF_core AND Region_Madeira,function_Region_Madeira,32,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Madeira,function_form,,EF_core AND EF_form AND Region_Madeira,function_form_Region_Madeira,11,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Madeira,function_transport,,EF_core AND EF_transport AND Region_Madeira,function_transport_Region_Madeira,0,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Madeira,structure_function,,ES_core AND EF_core AND Region_Madeira,structure_function_Region_Madeira,4,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Madeira,structure_abiotic,,ES_core AND Ocean_abiotic AND Region_Madeira,structure_abiotic_Region_Madeira,34,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Madeira,function_abiotic,,EF_core AND Ocean_abiotic AND Region_Madeira,function_abiotic_Region_Madeira,9,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Madeira,organisms_structure,,Ocean_organisms AND ES_core AND Region_Madeira,organisms_structure_Region_Madeira,158,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Madeira,transport_abiotic,,EF_transport AND Ocean_abiotic AND Region_Madeira,transport_abiotic_Region_Madeira,58,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Reunion,structure,,ES_core AND Region_Reunion,structure_Region_Reunion,164,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Reunion,function,,EF_core AND Region_Reunion,function_Region_Reunion,40,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Reunion,function_form,,EF_core AND EF_form AND Region_Reunion,function_form_Region_Reunion,15,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Reunion,function_transport,,EF_core AND EF_transport AND Region_Reunion,function_transport_Region_Reunion,3,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Reunion,structure_function,,ES_core AND EF_core AND Region_Reunion,structure_function_Region_Reunion,11,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Reunion,structure_abiotic,,ES_core AND Ocean_abiotic AND Region_Reunion,structure_abiotic_Region_Reunion,26,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Reunion,function_abiotic,,EF_core AND Ocean_abiotic AND Region_Reunion,function_abiotic_Region_Reunion,10,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Reunion,organisms_structure,,Ocean_organisms AND ES_core AND Region_Reunion,organisms_structure_Region_Reunion,88,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Reunion,transport_abiotic,,EF_transport AND Ocean_abiotic AND Region_Reunion,transport_abiotic_Region_Reunion,22,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Macaronesia,structure,,ES_core AND Region_Macaronesia,structure_Region_Macaronesia,804,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Macaronesia,function,,EF_core AND Region_Macaronesia,function_Region_Macaronesia,171,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Macaronesia,function_form,,EF_core AND EF_form AND Region_Macaronesia,function_form_Region_Macaronesia,74,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Macaronesia,function_transport,,EF_core AND EF_transport AND Region_Macaronesia,function_transport_Region_Macaronesia,6,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Macaronesia,structure_function,,ES_core AND EF_core AND Region_Macaronesia,structure_function_Region_Macaronesia,54,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Macaronesia,structure_abiotic,,ES_core AND Ocean_abiotic AND Region_Macaronesia,structure_abiotic_Region_Macaronesia,185,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Macaronesia,function_abiotic,,EF_core AND Ocean_abiotic AND Region_Macaronesia,function_abiotic_Region_Macaronesia,45,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Macaronesia,organisms_structure,,Ocean_organisms AND ES_core AND Region_Macaronesia,organisms_structure_Region_Macaronesia,517,0,0,0,0,0,0,0,0,0,0,0,0
+geographical,Macaronesia,transport_abiotic,,EF_transport AND Ocean_abiotic AND Region_Macaronesia,transport_abiotic_Region_Macaronesia,197,0,0,0,0,0,0,0,0,0,0,0,0
+broad_ecological,,structure,Ocean_generic,ES_core AND Ocean_generic,structure_Ocean_generic,44046,0,0,0,1,1,0,1,0,0,1,0,1
+broad_ecological,,function,Ocean_generic,EF_core AND Ocean_generic,function_Ocean_generic,12592,0,0,0,0,1,1,1,0,1,1,0,0
+broad_ecological,,function_form,Ocean_generic,EF_core AND EF_form AND Ocean_generic,function_form_Ocean_generic,4715,0,0,0,0,0,1,1,0,0,1,0,0
+broad_ecological,,function_transport,Ocean_generic,EF_core AND EF_transport AND Ocean_generic,function_transport_Ocean_generic,821,0,0,0,0,0,0,0,0,0,0,0,0
+broad_ecological,,structure_function,Ocean_generic,ES_core AND EF_core AND Ocean_generic,structure_function_Ocean_generic,3544,0,0,0,0,1,0,1,0,0,1,0,0
+broad_ecological,,structure_abiotic,Ocean_generic,ES_core AND Ocean_abiotic AND Ocean_generic,structure_abiotic_Ocean_generic,13151,0,0,0,0,0,0,0,0,0,0,0,0
+broad_ecological,,function_abiotic,Ocean_generic,EF_core AND Ocean_abiotic AND Ocean_generic,function_abiotic_Ocean_generic,5013,0,0,0,0,0,0,0,0,0,0,0,0
+broad_ecological,,organisms_structure,Ocean_generic,Ocean_organisms AND ES_core AND Ocean_generic,organisms_structure_Ocean_generic,26306,0,0,0,0,0,0,1,0,0,0,0,0
+broad_ecological,,transport_abiotic,Ocean_generic,EF_transport AND Ocean_abiotic AND Ocean_generic,transport_abiotic_Ocean_generic,18189,0,0,0,0,0,0,0,0,0,0,0,0
+broad_ecological,,structure,Ocean_habitats,ES_core AND Ocean_habitats,structure_Ocean_habitats,107793,0,0,0,1,0,0,1,0,0,1,0,0
+broad_ecological,,function,Ocean_habitats,EF_core AND Ocean_habitats,function_Ocean_habitats,24833,0,0,0,0,0,0,1,0,0,1,0,0
+broad_ecological,,function_form,Ocean_habitats,EF_core AND EF_form AND Ocean_habitats,function_form_Ocean_habitats,9769,0,0,0,0,0,0,1,0,0,1,0,0
+broad_ecological,,function_transport,Ocean_habitats,EF_core AND EF_transport AND Ocean_habitats,function_transport_Ocean_habitats,1227,0,0,0,0,0,0,0,0,0,0,0,0
+broad_ecological,,structure_function,Ocean_habitats,ES_core AND EF_core AND Ocean_habitats,structure_function_Ocean_habitats,7367,0,0,0,0,0,0,1,0,0,1,0,0
+broad_ecological,,structure_abiotic,Ocean_habitats,ES_core AND Ocean_abiotic AND Ocean_habitats,structure_abiotic_Ocean_habitats,25783,0,0,0,0,0,0,0,0,0,0,0,0
+broad_ecological,,function_abiotic,Ocean_habitats,EF_core AND Ocean_abiotic AND Ocean_habitats,function_abiotic_Ocean_habitats,8956,0,0,0,0,0,0,0,0,0,0,0,0
+broad_ecological,,organisms_structure,Ocean_habitats,Ocean_organisms AND ES_core AND Ocean_habitats,organisms_structure_Ocean_habitats,69308,0,0,0,0,0,0,1,0,0,0,0,0
+broad_ecological,,transport_abiotic,Ocean_habitats,EF_transport AND Ocean_abiotic AND Ocean_habitats,transport_abiotic_Ocean_habitats,21142,0,0,0,0,0,0,0,0,0,0,0,0
